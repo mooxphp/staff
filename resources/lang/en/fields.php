@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'status' => 'Status',
+    'legacy_id' => 'Legacy ID',
+    'short_code' => 'Short code',
+    'display_name' => 'Display name',
+    'first_name' => 'First name',
+    'last_name' => 'Last name',
+    'job_title' => 'Job title',
+    'email' => 'Email',
+    'phone' => 'Phone',
+    'language_id' => 'Language',
+    'linked_contact' => 'Linked contact',
+    'avatar' => 'Profile photo',
+    'companies' => 'Companies',
+    'assignments' => 'Assignments',
+    'owner' => 'Owner',
+    'owner_name' => 'Owner name',
+    'is_primary' => 'Primary',
+    'role' => 'Role',
+    'is_internal' => 'Internal',
+    'internal' => 'Internal',
+    'settings' => 'Settings',
+    'contact' => 'Contact',
+    'work' => 'Work',
+    'data' => 'Additional data',
+];
